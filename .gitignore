@@ -1,0 +1,13 @@
+# Local backups & exported lead data (never commit buyer PII or tokens)
+*.csv
+*.json
+plotlead_backup_*.json
+plotlead_meta_ads_dataset.html
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+*.log
